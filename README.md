@@ -12,7 +12,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=lamphuoc-nguyen&label=Profile%20views&color=8b5cf6&style=flat" alt="profile views" />
-  <a href="https://pawsandpath.tech"><img src="https://img.shields.io/badge/Live-pawsandpath.tech-ec4899?style=flat&logo=googlechrome&logoColor=white" alt="Paws & Path" /></a>
 </p>
 
 ---
